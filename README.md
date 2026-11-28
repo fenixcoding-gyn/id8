@@ -1,3 +1,3 @@
 # ID8
 
-ID8 Cluster
+ID8
