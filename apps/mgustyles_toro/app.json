@@ -589,7 +589,7 @@
       "key": "introMessage",
       "label": "Start-up message: words",
       "type": "choice",
-      "default": "mgu",
+      "default": "welcome",
       "options": [
         [
           "mgu",
