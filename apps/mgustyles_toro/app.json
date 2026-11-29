@@ -174,7 +174,7 @@
       "key": "profile",
       "label": "Car",
       "type": "choice",
-      "default": "x3m40i",
+      "default": "b58",
       "options": [
         [
           "x3m40i",
@@ -601,7 +601,7 @@
         ],
         [
           "welcome",
-          "Bem vindo"
+          "Welcome back"
         ],
         [
           "drive",
@@ -629,7 +629,7 @@
       "key": "introSeconds",
       "label": "Start-up message: how long",
       "type": "choice",
-      "default": "10",
+      "default": "6",
       "options": [
         [
           "6",
@@ -656,7 +656,7 @@
     {
       "key": "tCentre",
       "type": "choice",
-      "default": "off",
+      "default": "waze",
       "label": "Map opening",
       "options": [
         [
@@ -1362,7 +1362,7 @@
     {
       "key": "mSpeed2",
       "type": "choice",
-      "default": "on",
+      "default": "off",
       "label": "Second speed underneath",
       "options": [
         [
@@ -1587,7 +1587,7 @@
       "key": "mPanel",
       "label": "Footer panel shows",
       "type": "choice",
-      "default": "4wd",
+      "default": "mode",
       "options": [
         [
           "4wd",
@@ -1670,7 +1670,7 @@
     {
       "key": "pCentreSize",
       "type": "choice",
-      "default": "standard",
+      "default": "most",
       "label": "Centre picture: how much shows",
       "options": [
         [
@@ -1723,7 +1723,7 @@
     {
       "key": "pSpeed2",
       "type": "choice",
-      "default": "on",
+      "default": "off",
       "label": "Second speed underneath",
       "options": [
         [
@@ -1948,7 +1948,7 @@
       "key": "pPanel",
       "label": "Footer panel shows",
       "type": "choice",
-      "default": "4wd",
+      "default": "mode",
       "options": [
         [
           "4wd",
