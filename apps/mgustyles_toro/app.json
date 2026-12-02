@@ -112,14 +112,14 @@
       "key": "autoStart",
       "label": "Start at every startup",
       "type": "bool",
-      "default": true,
+      "default": false,
       "tab": "general"
     },
     {
       "key": "style",
       "label": "Style",
       "type": "choice",
-      "default": "toro",
+      "default": "mplus",
       "options": [
         [
           "toro",
@@ -140,7 +140,7 @@
       "key": "units",
       "label": "Units",
       "type": "choice",
-      "default": "imperial",
+      "default": "metric",
       "options": [
         [
           "imperial",
@@ -409,7 +409,7 @@
     },
     {
       "key": "flashStyle",
-      "label": "Limiter flash: shape",
+      "label": "Formato Wide, Full",
       "type": "choice",
       "default": "wide",
       "options": [
@@ -440,7 +440,7 @@
     },
     {
       "key": "bottomExtra",
-      "label": "BMW's bottom strip",
+      "label": "BMW's Inferior",
       "type": "choice",
       "default": "18",
       "options": [
@@ -506,7 +506,7 @@
     },
     {
       "key": "electric",
-      "label": "Electric range",
+      "label": "Autonomia Bateria",
       "type": "choice",
       "default": "off",
       "options": [
@@ -573,7 +573,7 @@
     },
     {
       "key": "holiday",
-      "label": "Holiday theme: falling snow and a Christmas tree",
+      "label": "Tema de Natal",
       "type": "bool",
       "default": false,
       "tab": "general"
@@ -582,7 +582,7 @@
       "key": "intro",
       "label": "Start-up message",
       "type": "bool",
-      "default": true,
+      "default": false,
       "tab": "general"
     },
     {
@@ -1256,7 +1256,7 @@
     {
       "key": "mCentre",
       "type": "choice",
-      "default": "off",
+      "default": "waze",
       "label": "Centre picture",
       "options": [
         [
@@ -1382,8 +1382,8 @@
     {
       "key": "mFootL",
       "type": "choice",
-      "default": "time",
-      "label": "Footer, left",
+      "default": "volts",
+      "label": "Rodape Esquerdo",
       "options": [
         [
           "time",
@@ -1450,8 +1450,8 @@
     {
       "key": "mFootM",
       "type": "choice",
-      "default": "range",
-      "label": "Footer, middle",
+      "default": "coolant",
+      "label": "Rodape central",
       "options": [
         [
           "time",
@@ -1518,8 +1518,8 @@
     {
       "key": "mFootR",
       "type": "choice",
-      "default": "outside",
-      "label": "Footer, right",
+      "default": "coolant",
+      "label": "Rodape Direito",
       "options": [
         [
           "time",
@@ -1743,8 +1743,8 @@
     {
       "key": "pFootL",
       "type": "choice",
-      "default": "time",
-      "label": "Footer, left",
+      "default": "volts",
+      "label": "Rodape Esquerdo",
       "options": [
         [
           "time",
@@ -1811,8 +1811,8 @@
     {
       "key": "pFootM",
       "type": "choice",
-      "default": "range",
-      "label": "Footer, middle",
+      "default": "coolant",
+      "label": "Rodape Central",
       "options": [
         [
           "time",
@@ -1879,8 +1879,8 @@
     {
       "key": "pFootR",
       "type": "choice",
-      "default": "outside",
-      "label": "Footer, right",
+      "default": "boost",
+      "label": "Rodape Direito",
       "options": [
         [
           "time",
@@ -1946,7 +1946,7 @@
     },
     {
       "key": "pPanel",
-      "label": "Footer panel shows",
+      "label": "4WD ou 2WD",
       "type": "choice",
       "default": "mode",
       "options": [
