@@ -1288,8 +1288,8 @@
     {
       "key": "mCentreSize",
       "type": "choice",
-      "default": "standard",
-      "label": "Centre picture: how much shows",
+      "default": "more",
+      "label": "Imagem Central",
       "options": [
         [
           "standard",
@@ -1518,7 +1518,7 @@
     {
       "key": "mFootR",
       "type": "choice",
-      "default": "coolant",
+      "default": "boost",
       "label": "Rodape Direito",
       "options": [
         [
@@ -1671,7 +1671,7 @@
       "key": "pCentreSize",
       "type": "choice",
       "default": "most",
-      "label": "Centre picture: how much shows",
+      "label": "Imagem Central",
       "options": [
         [
           "standard",
